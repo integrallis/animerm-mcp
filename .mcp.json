@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "animerm": {
+      "type": "http",
+      "url": "https://api.animerm.ai/mcp",
+      "headers": {
+        "Authorization": "Bearer ${ANIMERM_API_KEY}"
+      }
+    }
+  }
+}

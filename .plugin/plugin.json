@@ -1,0 +1,10 @@
+{
+  "name": "animerm",
+  "version": "0.1.0",
+  "description": "Turn Mermaid diagrams into animated GIF or MP4 from your AI assistant. Needs an animerm.ai API key; new accounts have 10 free credits.",
+  "author": { "name": "animerm.ai", "url": "https://animerm.ai" },
+  "homepage": "https://animerm.ai/mcp",
+  "repository": "https://github.com/integrallis/animerm-mcp",
+  "logo": "assets/logo.png",
+  "keywords": ["mermaid", "diagrams", "animation", "gif", "mp4", "mcp"]
+}
