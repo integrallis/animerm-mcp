@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.animerm/animerm",
+  "title": "animerm.ai",
+  "description": "Render Mermaid diagrams as animated GIF or MP4 and get a download link.",
+  "version": "0.1.0",
+  "websiteUrl": "https://animerm.ai/mcp",
+  "icons": [
+    { "src": "https://animerm.ai/logo-no-text-512.png", "mimeType": "image/png", "sizes": ["512x512"] }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.animerm.ai/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Your animerm.ai API key, sent as: Bearer arm_... Create one on your account page at https://animerm.ai",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
