@@ -8,37 +8,29 @@ This is a hosted server, so there is nothing to build or run. This repository ho
 
 - **URL:** `https://api.animerm.ai/mcp`
 - **Transport:** Streamable HTTP
-- **Authentication:** an API key, sent as `Authorization: Bearer arm_...`
+- **Authentication:** sign in with your browser (OAuth), or send an API key as `Authorization: Bearer arm_...`
+- **Claude directory:** [claude.ai/directory/animerm](https://claude.ai/directory/animerm)
 - **Registry name:** `ai.animerm/animerm`
 
 ## Setup
 
-1. Sign up at [animerm.ai](https://animerm.ai) and create an API key on your account page. Keys start with `arm_`.
-2. Add the server to your client with one of the configurations below. Replace `arm_your_api_key_here` with your key.
+Sign up at [animerm.ai](https://animerm.ai) first. Claude signs in with your browser, so it needs no API key.
+
+### Claude (web and desktop)
+
+Open [animerm.ai in the Claude directory](https://claude.ai/directory/animerm) and connect it. Sign in to animerm.ai and choose Allow.
 
 ### Claude Code
 
+Run this, then type `/mcp` to sign in:
+
 ```bash
-claude mcp add --transport http animerm https://api.animerm.ai/mcp --header "Authorization: Bearer arm_your_api_key_here"
+claude mcp add --transport http animerm https://api.animerm.ai/mcp
 ```
 
-### Claude Desktop
+### Other clients
 
-Needs [Node.js](https://nodejs.org). Go to Settings, Developer, Edit Config:
-
-```json
-{
-  "mcpServers": {
-    "animerm": {
-      "command": "npx",
-      "args": ["-y", "mcp-remote", "https://api.animerm.ai/mcp", "--header", "Authorization:${AUTH_HEADER}"],
-      "env": {
-        "AUTH_HEADER": "Bearer arm_your_api_key_here"
-      }
-    }
-  }
-}
-```
+Create an API key on your animerm.ai account page. Keys start with `arm_`. Replace `arm_your_api_key_here` below with your key.
 
 ### VS Code
 
